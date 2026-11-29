@@ -9,9 +9,9 @@
 ![](https://skillicons.dev/icons?i=vscode,pycharm,vercel,supabase,firebase,figma,notion,obsidian&theme=dark)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-17%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-18%20hrs%2035%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2057%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-18%20hrs%2033%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-51-blue?style=flat)
 
@@ -54,49 +54,48 @@ Sunday                   2 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Python                   52 mins             ██████████░░░░░░░░░░░░░░░   40.62 % 
-JavaScript               19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
-YAML                     19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.10 % 
-TypeScript               18 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-Bash                     15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
+Python                   52 mins             ███████████████░░░░░░░░░░   59.44 % 
+YAML                     19 mins             ██████░░░░░░░░░░░░░░░░░░░   22.10 % 
+Bash                     15 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
+Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
+Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 🔥 Editors: 
-Opencode Cli             43 mins             ████████░░░░░░░░░░░░░░░░░   33.66 % 
-VS Code                  40 mins             ████████░░░░░░░░░░░░░░░░░   31.38 % 
-Copilot CLI              36 mins             ███████░░░░░░░░░░░░░░░░░░   28.32 % 
-OpenCode                 8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
+VS Code                  39 mins             ███████████░░░░░░░░░░░░░░   44.59 % 
+Copilot CLI              36 mins             ██████████░░░░░░░░░░░░░░░   41.44 % 
+OpenCode                 8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.72 % 
+Opencode Cli             3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
 
 🐱‍💻 Projects: 
-api                      1 hr 2 mins         ████████████░░░░░░░░░░░░░   48.54 % 
-screenshot-to-scene-6121-37 mins             ███████░░░░░░░░░░░░░░░░░░   29.13 % 
-newforremind             24 mins             █████░░░░░░░░░░░░░░░░░░░░   19.31 % 
-Unknown Project          3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
+api                      1 hr 2 mins         ██████████████████░░░░░░░   71.03 % 
+newforremind             24 mins             ███████░░░░░░░░░░░░░░░░░░   28.26 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
 
 💻 Operating System: 
-Windows                  2 hrs 9 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 28 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 45 mins (81.41%)
+⏱ AI Coding Time: 1 hr 4 mins (72.8%)
 
-✍️ 3,144 lines written by AI, 104 lines written by hand (96.8% AI-written)
+✍️ 2,875 lines written by AI, 104 lines written by hand (96.51% AI-written)
 
-🔤 462,201 Input Tokens, 142,068 Output Tokens
+🔤 246,748 Input Tokens, 64,409 Output Tokens
 
-💵 $40.00 Estimated AI Cost This Week
+💵 $14.70 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 12 AI Prompts
+🧠 4 AI Sessions, 7 AI Prompts
 
-DeepSeek                 3,172 lines         █████████████████████████   100.00 % 
+DeepSeek                 2,903 lines         █████████████████████████   100.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.8% of written lines came from AI
-📝 Concise Prompter — average 90 characters per prompt
+🤖 AI-Driven — 96.51% of written lines came from AI
+📝 Concise Prompter — average 101 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 4.23% of changed lines were hand-edited
+🚀 High AI Trust — 4.61% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -115,5 +114,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dawwud07/dawwud07/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 06:47:56 UTC
+ Last Updated on 29/11/2026 06:09:06 UTC
 <!--END_SECTION:waka-->
