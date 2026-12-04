@@ -54,48 +54,47 @@ Sunday                   2 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Python                   52 mins             ███████████████░░░░░░░░░░   59.44 % 
-YAML                     19 mins             ██████░░░░░░░░░░░░░░░░░░░   22.10 % 
-Bash                     15 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
-Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+YAML                     19 mins             ██████████░░░░░░░░░░░░░░░   39.64 % 
+Bash                     15 mins             ████████░░░░░░░░░░░░░░░░░   32.12 % 
+Python                   13 mins             ███████░░░░░░░░░░░░░░░░░░   27.38 % 
+Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
+Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 🔥 Editors: 
-VS Code                  39 mins             ███████████░░░░░░░░░░░░░░   44.59 % 
-Copilot CLI              36 mins             ██████████░░░░░░░░░░░░░░░   41.44 % 
-OpenCode                 8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.72 % 
-Opencode Cli             3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
+Copilot CLI              31 mins             ████████████████░░░░░░░░░   63.52 % 
+VS Code                  15 mins             ████████░░░░░░░░░░░░░░░░░   30.73 % 
+OpenCode                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
 
 🐱‍💻 Projects: 
-api                      1 hr 2 mins         ██████████████████░░░░░░░   71.03 % 
-newforremind             24 mins             ███████░░░░░░░░░░░░░░░░░░   28.26 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+api                      45 mins             ███████████████████████░░   91.80 % 
+newforremind             4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
 
 💻 Operating System: 
-Windows                  1 hr 28 mins        █████████████████████████   100.00 % 
+Windows                  49 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 4 mins (72.8%)
+⏱ AI Coding Time: 35 mins (72.51%)
 
-✍️ 2,875 lines written by AI, 104 lines written by hand (96.51% AI-written)
+✍️ 0 lines written by AI, 87 lines written by hand (0.0% AI-written)
 
-🔤 246,748 Input Tokens, 64,409 Output Tokens
+🔤 82,990 Input Tokens, 0 Output Tokens
 
-💵 $14.70 Estimated AI Cost This Week
+💵 $3.55 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 7 AI Prompts
+🧠 2 AI Sessions, 4 AI Prompts
 
-DeepSeek                 2,903 lines         █████████████████████████   100.00 % 
+DeepSeek                 29 lines            █████████████████████████   100.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.51% of written lines came from AI
-📝 Concise Prompter — average 101 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 132 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 4.61% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -114,5 +113,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dawwud07/dawwud07/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 20:35:57 UTC
+ Last Updated on 04/12/2026 00:11:58 UTC
 <!--END_SECTION:waka-->
