@@ -54,47 +54,23 @@ Sunday                   2 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-YAML                     19 mins             ██████████░░░░░░░░░░░░░░░   39.64 % 
-Bash                     15 mins             ████████░░░░░░░░░░░░░░░░░   32.12 % 
-Python                   13 mins             ███████░░░░░░░░░░░░░░░░░░   27.38 % 
-Docker                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Copilot CLI              31 mins             ████████████████░░░░░░░░░   63.52 % 
-VS Code                  15 mins             ████████░░░░░░░░░░░░░░░░░   30.73 % 
-OpenCode                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+Copilot CLI              1 min               ████████████████░░░░░░░░░   62.80 % 
+Opencode Cli             0 secs              █████████░░░░░░░░░░░░░░░░   37.20 % 
 
 🐱‍💻 Projects: 
-api                      45 mins             ███████████████████████░░   91.80 % 
-newforremind             4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  49 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 mins (72.51%)
-
-✍️ 0 lines written by AI, 87 lines written by hand (0.0% AI-written)
-
-🔤 82,990 Input Tokens, 0 Output Tokens
-
-💵 $3.55 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 4 AI Prompts
-
-DeepSeek                 29 lines            █████████████████████████   100.00 % 
-Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 132 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -113,5 +89,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dawwud07/dawwud07/main/assets/bar_graph.png)
 
 
- Last Updated on 04/12/2026 00:11:58 UTC
+ Last Updated on 05/12/2026 06:34:57 UTC
 <!--END_SECTION:waka-->
