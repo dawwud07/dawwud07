@@ -61,10 +61,10 @@ Bash                     2 mins              ░░░░░░░░░░░�
 Git Config               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
 
 🔥 Editors: 
-Opencode Cli             47 mins             █████████░░░░░░░░░░░░░░░░   37.03 % 
-VS Code                  47 mins             █████████░░░░░░░░░░░░░░░░   36.93 % 
-OpenCode                 29 mins             ██████░░░░░░░░░░░░░░░░░░░   23.49 % 
-Copilot CLI              3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+VS Code                  47 mins             █████████░░░░░░░░░░░░░░░░   37.62 % 
+Opencode Cli             46 mins             █████████░░░░░░░░░░░░░░░░   37.03 % 
+OpenCode                 29 mins             ██████░░░░░░░░░░░░░░░░░░░   23.92 % 
+Copilot CLI              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
 
 🐱‍💻 Projects: 
 map_bek                  1 hr 56 mins        ███████████████████████░░   93.35 % 
@@ -84,14 +84,13 @@ Windows                  2 hrs 5 mins        ███████████�
 
 🔤 754,550 Input Tokens, 169,635 Output Tokens
 
-💵 $52.99 Estimated AI Cost This Week
+💵 $49.95 Estimated AI Cost This Week
 
 🧠 3 AI Sessions, 18 AI Prompts
 
-Nemotron                 2,178 lines         █████████████░░░░░░░░░░░░   52.47 % 
-DeepSeek                 1,918 lines         ████████████░░░░░░░░░░░░░   46.21 % 
-GPT                      55 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
-Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Nemotron                 2,178 lines         █████████████░░░░░░░░░░░░   52.84 % 
+DeepSeek                 1,889 lines         ███████████░░░░░░░░░░░░░░   45.83 % 
+GPT                      55 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 96.66% of written lines came from AI
@@ -116,5 +115,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dawwud07/dawwud07/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 11:17:13 UTC
+ Last Updated on 17/12/2026 04:59:18 UTC
 <!--END_SECTION:waka-->
