@@ -30,21 +30,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                14 commits          ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
-🌆 Daytime                32 commits          ██████████████░░░░░░░░░░░   56.14 % 
-🌃 Evening                11 commits          █████░░░░░░░░░░░░░░░░░░░░   19.30 % 
+🌞 Morning                14 commits          ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
+🌆 Daytime                32 commits          ██████████████░░░░░░░░░░░   55.17 % 
+🌃 Evening                12 commits          █████░░░░░░░░░░░░░░░░░░░░   20.69 % 
 🌙 Night                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   3 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-Tuesday                  6 commits           ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
-Wednesday                4 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
-Thursday                 14 commits          ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
-Friday                   4 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
-Saturday                 24 commits          ███████████░░░░░░░░░░░░░░   42.11 % 
-Sunday                   2 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
+Monday                   3 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Tuesday                  6 commits           ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+Wednesday                4 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
+Thursday                 14 commits          ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
+Friday                   5 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
+Saturday                 24 commits          ██████████░░░░░░░░░░░░░░░   41.38 % 
+Sunday                   2 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
 ```
 
 
@@ -54,49 +54,45 @@ Sunday                   2 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Markdown                 1 hr                ████████████░░░░░░░░░░░░░   48.50 % 
-Python                   56 mins             ███████████░░░░░░░░░░░░░░   44.94 % 
-Text                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
-Bash                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
-Git Config               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+Python                   1 hr 3 mins         ██████████████░░░░░░░░░░░   54.39 % 
+Markdown                 44 mins             █████████░░░░░░░░░░░░░░░░   37.65 % 
+Bash                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
+Git Config               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
 
 🔥 Editors: 
-VS Code                  47 mins             █████████░░░░░░░░░░░░░░░░   37.62 % 
-Opencode Cli             46 mins             █████████░░░░░░░░░░░░░░░░   37.03 % 
-OpenCode                 29 mins             ██████░░░░░░░░░░░░░░░░░░░   23.92 % 
-Copilot CLI              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Opencode Cli             1 hr 16 mins        ████████████████░░░░░░░░░   65.18 % 
+VS Code                  29 mins             ██████░░░░░░░░░░░░░░░░░░░   25.37 % 
+OpenCode                 11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
 
 🐱‍💻 Projects: 
-map_bek                  1 hr 56 mins        ███████████████████████░░   93.35 % 
-Unknown Project          5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
-api                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+map_bek                  1 hr 51 mins        ████████████████████████░   95.33 % 
+Unknown Project          5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
 
 💻 Operating System: 
-Windows                  2 hrs 5 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 56 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 58 mins (94.42%)
+⏱ AI Coding Time: 1 hr 51 mins (95.28%)
 
-✍️ 4,104 lines written by AI, 142 lines written by hand (96.66% AI-written)
+✍️ 5,889 lines written by AI, 2 lines written by hand (99.97% AI-written)
 
-🔤 754,550 Input Tokens, 169,635 Output Tokens
+🔤 749,860 Input Tokens, 311,642 Output Tokens
 
-💵 $49.95 Estimated AI Cost This Week
+💵 $79.51 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 18 AI Prompts
+🧠 2 AI Sessions, 12 AI Prompts
 
-Nemotron                 2,178 lines         █████████████░░░░░░░░░░░░   52.84 % 
-DeepSeek                 1,889 lines         ███████████░░░░░░░░░░░░░░   45.83 % 
-GPT                      55 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
+DeepSeek                 5,908 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.66% of written lines came from AI
-📝 Concise Prompter — average 165 characters per prompt
+🤖 AI-Driven — 99.97% of written lines came from AI
+📝 Concise Prompter — average 128 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 3.33% of changed lines were hand-edited
+🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -115,5 +111,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dawwud07/dawwud07/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 04:24:44 UTC
+ Last Updated on 19/12/2026 04:18:59 UTC
 <!--END_SECTION:waka-->
