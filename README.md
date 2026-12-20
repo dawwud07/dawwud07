@@ -9,9 +9,9 @@
 ![](https://skillicons.dev/icons?i=vscode,pycharm,vercel,supabase,firebase,figma,notion,obsidian&theme=dark)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-20%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-21%20hrs%209%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-20%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-21%20hrs%201%20min-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -30,21 +30,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                14 commits          ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
-🌆 Daytime                32 commits          ██████████████░░░░░░░░░░░   55.17 % 
-🌃 Evening                12 commits          █████░░░░░░░░░░░░░░░░░░░░   20.69 % 
+🌞 Morning                15 commits          ██████░░░░░░░░░░░░░░░░░░░   25.42 % 
+🌆 Daytime                32 commits          ██████████████░░░░░░░░░░░   54.24 % 
+🌃 Evening                12 commits          █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
 🌙 Night                  0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   3 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
-Tuesday                  6 commits           ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
-Wednesday                4 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-Thursday                 14 commits          ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
-Friday                   5 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
-Saturday                 24 commits          ██████████░░░░░░░░░░░░░░░   41.38 % 
-Sunday                   2 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+Monday                   3 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
+Tuesday                  6 commits           ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
+Wednesday                4 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
+Thursday                 14 commits          ██████░░░░░░░░░░░░░░░░░░░   23.73 % 
+Friday                   5 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 % 
+Saturday                 25 commits          ███████████░░░░░░░░░░░░░░   42.37 % 
+Sunday                   2 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
 ```
 
 
@@ -54,45 +54,44 @@ Sunday                   2 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Python                   1 hr 3 mins         ██████████████░░░░░░░░░░░   54.39 % 
-Markdown                 44 mins             █████████░░░░░░░░░░░░░░░░   37.65 % 
-Bash                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
-Git Config               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
+Python                   44 mins             █████████████████░░░░░░░░   68.05 % 
+Markdown                 14 mins             █████░░░░░░░░░░░░░░░░░░░░   21.91 % 
+Bash                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
+YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
 
 🔥 Editors: 
-Opencode Cli             1 hr 16 mins        ████████████████░░░░░░░░░   65.18 % 
-VS Code                  29 mins             ██████░░░░░░░░░░░░░░░░░░░   25.37 % 
-OpenCode                 11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
+Opencode Cli             48 mins             ███████████████████░░░░░░   74.12 % 
+VS Code                  15 mins             ██████░░░░░░░░░░░░░░░░░░░   24.06 % 
+OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
 
 🐱‍💻 Projects: 
-map_bek                  1 hr 51 mins        ████████████████████████░   95.33 % 
-Unknown Project          5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+map_bek                  1 hr 6 mins         █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 56 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 6 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 51 mins (95.28%)
+⏱ AI Coding Time: 1 hr 2 mins (94.04%)
 
-✍️ 5,889 lines written by AI, 2 lines written by hand (99.97% AI-written)
+✍️ 4,802 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 749,860 Input Tokens, 311,642 Output Tokens
+🔤 839,256 Input Tokens, 291,656 Output Tokens
 
-💵 $79.51 Estimated AI Cost This Week
+💵 $63.07 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 12 AI Prompts
+🧠 2 AI Sessions, 5 AI Prompts
 
-DeepSeek                 5,908 lines         █████████████████████████   100.00 % 
+DeepSeek                 4,806 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.97% of written lines came from AI
-📝 Concise Prompter — average 128 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.03% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 50 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -111,5 +110,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dawwud07/dawwud07/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 04:18:59 UTC
+ Last Updated on 20/12/2026 04:00:18 UTC
 <!--END_SECTION:waka-->
