@@ -54,44 +54,46 @@ Sunday                   2 commits           █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Python                   24 mins             █████████████████░░░░░░░░   68.96 % 
-Markdown                 10 mins             ███████░░░░░░░░░░░░░░░░░░   28.31 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Python                   57 mins             ████████████░░░░░░░░░░░░░   47.84 % 
+Markdown                 42 mins             █████████░░░░░░░░░░░░░░░░   35.13 % 
+C++                      16 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
+Other                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 
 🔥 Editors: 
-Opencode Cli             19 mins             ██████████████░░░░░░░░░░░   54.69 % 
-VS Code                  14 mins             ██████████░░░░░░░░░░░░░░░   41.94 % 
-OpenCode                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
+Opencode Cli             1 hr 6 mins         ██████████████░░░░░░░░░░░   55.63 % 
+VS Code                  53 mins             ███████████░░░░░░░░░░░░░░   44.37 % 
 
 🐱‍💻 Projects: 
-map_bek                  35 mins             █████████████████████████   100.00 % 
+STOFF2                   1 hr 49 mins        ███████████████████████░░   91.21 % 
+Unknown Project          10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
 
 💻 Operating System: 
-Windows                  35 mins             █████████████████████████   100.00 % 
+Windows                  1 hr 59 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 mins (90.44%)
+⏱ AI Coding Time: 1 hr 55 mins (96.5%)
 
-✍️ 634 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 7,813 lines written by AI, 2 lines written by hand (99.97% AI-written)
 
-🔤 491,782 Input Tokens, 110,873 Output Tokens
+🔤 3,665,761 Input Tokens, 435,267 Output Tokens
 
-💵 $30.10 Estimated AI Cost This Week
+💵 $106.81 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 4 AI Prompts
+🧠 2 AI Sessions, 11 AI Prompts
 
-DeepSeek                 1,043 lines         █████████████████████████   100.00 % 
+DeepSeek                 7,477 lines         ████████████████████████░   95.49 % 
+Opencode-Cli             353 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 50 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🤖 AI-Driven — 99.97% of written lines came from AI
+📚 Verbose Prompter — average 8,594 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -110,5 +112,5 @@ HTML                     1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/dawwud07/dawwud07/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 04:58:12 UTC
+ Last Updated on 27/12/2026 04:46:36 UTC
 <!--END_SECTION:waka-->
